@@ -4,6 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
+        // gets user input for first and last name and displays it
         Console.WriteLine("What is your first name? ");
         string firstName = Console.ReadLine();
 

@@ -5,6 +5,7 @@ class Program
 {
     static void Main(string[] args)
     {
+        // Asks user for their grade
         Console.Write("What is your grade percentage? ");
         string input = Console.ReadLine();
         int grade = int.Parse(input);
@@ -12,6 +13,7 @@ class Program
         string gradeSign = "";
         int gradeValue = grade % 10;
 
+        // determines users letter grade based on their input
         if (grade >= 90)
         {
             letterGrade = "A";
@@ -40,6 +42,7 @@ class Program
             letterGrade = "F";
         }
 
+        // determines the grade sign
         if (gradeValue >= 7)
         {
             gradeSign = "+";
@@ -53,6 +56,7 @@ class Program
             gradeSign = "";
         }
 
+        // stops the grade sign for A+ or F- or F+ from showing up as they don't exist
         if (grade >= 97)
         {
             gradeSign = "";
@@ -62,6 +66,7 @@ class Program
             gradeSign = "";
         }
 
+        // Lets user know if they passed or failed
         if (grade >= 70)
         {
             Console.WriteLine("You have passed! Congrats!");
@@ -71,7 +76,7 @@ class Program
             Console.WriteLine("Sorry, you didn't pass. Keep trying!");
         }
 
-
+        // displays result
         Console.WriteLine($"Your grade is {letterGrade}{gradeSign}.");
     }
 }
