@@ -1,0 +1,4 @@
+3100
+SimpleGoal|Brush Teeth|Daily|100|True
+EternalGoal|Eat Healthy|Daily|1500
+ChecklistGoal|Workout|Daily|1500|1|6|100
